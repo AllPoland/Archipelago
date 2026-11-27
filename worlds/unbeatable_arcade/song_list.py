@@ -96,7 +96,9 @@ base_songs = [
     {"name":"excited delirium", "b":3, "n":7, "h":10, "e":13, "u":19, "s":-1},
     {"name":"shut up until i'm done", "b":2, "n":5, "h":8, "e":10, "u":13, "s":18},
     {"name":"show me", "b":5, "n":9, "h":12, "e":14, "u":20, "s":-1},
-    {"name":"it may be greenish ~that future of ours~", "b":3, "n":9, "h":12, "e":15, "u":23, "s":25}
+    {"name":"it may be greenish ~that future of ours~", "b":3, "n":9, "h":12, "e":15, "u":23, "s":25},
+    {"name":"citation needed", "b":5, "n":9, "h":11, "e":13, "u":19, "s":-1},
+    {"name":"feel anything", "b":2, "n":7, "h":9, "e":12, "u":18, "s":-1}
 ]
 
 # All songs included with the breakout edition
