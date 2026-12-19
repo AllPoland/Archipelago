@@ -43,7 +43,7 @@ base_songs = [
     {"name":"loner", "b":2, "n":6, "h":8, "e":11, "u":14, "s":-1},
     {"name":"loner (live)", "b":3, "n":6, "h":8, "e":11, "u":15, "s":-1},
     {"name":"low (nsr ending theme)", "b":5, "n":9, "h":11, "e":14, "u":17, "s":19},
-    {"name":"memorized", "b":3, "n":7, "h":10, "e":12, "u":15, "s":-1},
+    {"name":"memorized", "b":3, "n":7, "h":10, "e":12, "u":15, "s":20},
     {"name":"mirror", "b":2, "n":8, "h":9, "e":11, "u":16, "s":16},
     {"name":"mirror - kamome sano remix", "b":4, "n":9, "h":11, "e":13, "u":21, "s":-1},
     {"name":"motherbound", "b":6, "n":9, "h":11, "e":15, "u":20, "s":22},
@@ -98,7 +98,10 @@ base_songs = [
     {"name":"show me", "b":5, "n":9, "h":12, "e":14, "u":20, "s":-1},
     {"name":"it may be greenish ~that future of ours~", "b":3, "n":9, "h":12, "e":15, "u":23, "s":25},
     {"name":"citation needed", "b":5, "n":9, "h":11, "e":13, "u":19, "s":-1},
-    {"name":"feel anything", "b":2, "n":7, "h":9, "e":12, "u":18, "s":-1}
+    {"name":"feel anything", "b":2, "n":7, "h":9, "e":12, "u":18, "s":-1},
+    {"name":"reflecting back. (seven years different remix)", "b":6, "n":9, "h":12, "e":15, "u":19, "s":-1},
+    {"name":"proper break-beat", "b":4, "n":9, "h":13, "e":16, "u":21, "s":23},
+    {"name":"no signal (postergirlxoxo vip)", "b":5, "n":9, "h":13, "e":16, "u":21, "s":-1}
 ]
 
 # All songs included with the breakout edition
@@ -114,6 +117,7 @@ breakout_songs = [
     {"name":"misery index", "b":4, "n":8, "h":12, "e":14, "u":17, "s":21},
     {"name":"square up", "b":4, "n":8, "h":11, "e":12, "u":18, "s":-1},
     {"name":"welcome to slamtown", "b":2, "n":7, "h":10, "e":13, "u":19, "s":-1},
+    {"name":"square up (locked in)", "b":3, "n":9, "h":11, "e":13, "u":15, "s":19}
 ]
 
 content_companion_songs = [
